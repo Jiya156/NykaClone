@@ -1,0 +1,581 @@
+#div{
+    background-image: url(https://images-static.naikaa.com/media/wysiwyg/2021/common-strip.jpg);
+    /* display:block;
+    position: fixed; */
+    text-decoration: none;
+}
+#div ul{
+    text-align:right; 
+    padding:10px 100px 10px 150px;
+    font-size: medium;
+    margin:0px;
+    color:black;
+    text-decoration: none;
+}
+#div li{
+    display:inline;
+    list-style-type: none;
+    padding:0px 10px 10px 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    color:black;
+}
+#div li a:hover{
+    font-weight: none;
+    color:white;
+}
+#div li a:link{
+    text-decoration: none;
+}
+#navbar fieldset{
+    border-top:white;
+    border-left:white;
+    border-right:white;
+}
+#navbar table{
+    padding:10px 0px 0px 150px;
+}
+#navbar td{
+    display:inline;
+    list-style-type: none;
+    padding:0px 10px 10px 10px;
+    font-size:95%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style:bold;
+}
+#navbar td img{
+    height:30px;
+}
+#navbar td input{
+    border-width:thin;
+    border-color:whitesmoke;
+    background-color:rgba(128, 128, 128, 0.144);
+    padding:10px;
+    color:grey;
+    font-size:medium;
+    margin-left:230px;
+    border-radius:5px;
+}
+#navbar td button{
+    border-radius:5px;
+}
+#navbar td button{
+    padding:10px;
+    margin-right:30px;
+    background-color:rgba(251, 35, 107, 0.842);
+    border-style:none;
+}
+#navbar table td:hover{
+    font-weight:none;
+    color:rgb(252, 120, 142);
+}
+#l3 fieldset{
+    border-bottom-color:grey;
+    border-top-color:white;
+    border-left-color:white;
+    border-right-color:white;
+    border-width:thin;
+}
+#l3 ul{
+    text-align:center;
+    margin-right:250px;
+    margin:7px 0px 7px 0px;
+}
+#l3 ul li{
+    list-style-type: none;
+    display: inline;
+    color:gray;
+    padding:10px 10px 10px 10px;
+    font-size:15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#l3 ul li:hover{
+    font-weight: none;
+    color:rgb(252, 120, 142);
+}
+#imgl4{
+    overflow:auto;
+}
+#imgl4::-webkit-scrollbar{
+    width:0%;
+}
+#imgl4 table{
+    margin:10px 10px 30px 40px;
+}
+#imgl4 table td{
+    padding:0px 10px 30px 0px;
+}
+#imgl4 table td img{
+    border-radius:7px;
+}
+#div2{
+    margin:0px 0px 10px 40px;
+}
+.p1{
+    font-size:x-large;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.p2{
+    color:gray;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+}
+.img{
+    margin:0px 0px 10px 40px;
+    width:1500px;
+    border-radius:7px;
+}
+#div3{
+    overflow:auto; 
+}
+#div3::-webkit-scrollbar{
+    width:0%;
+}
+#div3{
+    margin:0px 20px 10px 0px;
+    background-color:rgba(124, 123, 123, 0.168);
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius:7px;
+}
+#div3 h2{
+    padding-left:40px;
+}
+#div3 table{
+    text-indent:20px;
+    padding-top:10px;
+    margin-bottom:10px;
+    padding-left:40px;
+}
+#div3 table td img{
+    border-radius:7px;
+}
+#div4{
+    margin:0px 0px 10px 40px;
+}
+#div4 h2{
+    font-family: Arial, Helvetica, sans-serif;
+}
+#div4 img{
+    border-radius:7px;
+}
+#div5{
+    overflow:auto;
+}
+#div5::-webkit-scrollbar{
+    width:0%;
+}
+#div5{
+    margin:40px 0px 10px 20px;
+}
+#div5 table{
+    text-indent:20px;
+}
+#div5 table td img{
+    border-radius:7px;
+}
+.t1{
+    text-align:center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+}
+#div6{
+    margin:0px 0px 10px 40px;
+}
+#div6 h2{
+    font-family: Arial, Helvetica, sans-serif;
+}
+#div6 img{
+    border-radius:7px;
+}
+#div7{
+    margin:40px 0px 30px 40px;
+}
+#div7 table{
+    text-indent:20px;
+}
+#div8{
+    margin:0px 0px 10px 30px;
+    overflow: auto;
+}
+#div8::-webkit-scrollbar{
+    width:0%;
+}
+#div8 h2{
+    font-family: Arial, Helvetica, sans-serif;
+    text-indent:10px;
+}
+#div8 table{
+    text-indent:10px;
+}
+#div8 table td img{
+    border-radius:7px;
+}
+.img1{
+    margin-top:30px
+}
+#div9{
+    margin:0px 0px 10px 40px;
+    overflow:auto;
+}
+#div9::-webkit-scrollbar{
+    width:0%;
+}
+#div9 table{
+    text-indent:5px;
+}
+#div9 table td img{
+    border-radius:7px;
+}
+#div10{
+    margin:10px 0px 0px 40px;
+    overflow:auto;
+}
+#div10::-webkit-scrollbar{
+    width:0%;
+}
+#div10 table td img{
+    border-radius:7px;
+}
+#div11{
+    margin:0px 0px 10px 30px;
+    overflow:auto;
+}
+#div11 h2{
+    font-family: Arial, Helvetica, sans-serif;
+     text-indent:20px; 
+}
+#div11 table{
+    text-indent:20px;
+    padding-bottom:20px;
+}
+#div11::-webkit-scrollbar{
+    width:0%;
+}
+#div11 table td img{
+    border-radius:7px;
+}
+.t2{
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 300;
+    padding:20px 0px 0px 0px;
+}
+.t3{
+    font-size: large;
+    color:grey;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#div12{
+    margin:30px 0px 10px 30px;
+}
+.t4{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-large;
+}
+.t5{
+    font-family: Arial, Helvetica, sans-serif;
+    color: gray;
+}
+#div12 h2{
+    font-family: Arial, Helvetica, sans-serif;
+     text-indent:20px; 
+}
+#div12 table{
+    text-indent:20px;
+    padding-bottom:20px;
+}
+#div12 table td img{
+    border-radius:7px;
+}
+#div13{
+    margin:30px 0px 0px 50px;
+}
+#div13 h2{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size:24px;
+}
+#div13 p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: medium;
+    color: gray;
+    margin-top:-15px;
+}
+#div14{
+    margin:30px 0px 0px 40px;
+    overflow:auto;
+}
+/* 32_Jiya modi_Sec-A_Web Tech */
+#div14::-webkit-scrollbar{
+    width:0%;
+}
+#div14 fieldset{
+    margin:0px 20px 10px 0px;
+    border-width: thin;
+    border-color: rgba(128, 128, 128, 0.288);
+    border-radius:7px;
+}
+#t1 div{
+    display:inline;
+    padding-right:10px;
+}
+.t6{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    margin-top:5px;
+}
+.t7{
+    color: gray;
+    margin:5px 0px 15px 0px;
+}
+#div15{
+    margin:30px 0px 0px 40px;
+    overflow: auto;
+}
+#div15::-webkit-scrollbar{
+    width:0%;
+}
+#div15 table{
+    text-indent:10px;
+}
+#div15 table td img{
+    border-radius:7px;
+}
+.container {
+    position: relative;
+    text-align: center;
+    color: white;
+  }
+.td1{
+    position: absolute;
+    bottom: 20px;
+    left: 60px;
+    right:50px;
+    font-size: xx-large;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#div16{
+    padding:30px 0px 0px 50px;
+    background-color: rgba(17, 208, 246, 0.068);
+}
+#div16 table{
+    text-indent:20px;
+    padding-top:15px;
+}
+#div16 img{
+    border-radius:7px;
+}
+.t8{
+    text-align:center;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: large;
+}
+#div17{
+    margin:20px 0px 10px 40px;
+}
+#div17 table{
+    border-spacing: 0px;
+    padding:0px 0px 0px 0px;
+}
+#div17 table td{
+    padding:0px;
+    margin:0px;
+}
+#div17 table td img{
+    padding:0px;
+    margin:0px;
+}
+#t2 td{
+    margin:-5px -2px 0px 0px;
+    border-spacing:0px;
+    text-indent: 0px;
+}
+#div18{
+    margin:30px 0px 0px 40px;
+}
+#div18 img{
+    border-radius:7px;
+}
+#div18 h2{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: x-large;
+}
+#img1{
+    margin:30px 0px 0px 40px;
+}
+#img1{
+    border-radius:7px;
+}
+#div19{
+    margin:30px 0px 0px 20px;
+    overflow: auto;
+}
+#div19::-webkit-scrollbar{
+    width:0%;
+}
+#div19 table{
+    text-indent:20px;
+}
+#div19 table td img{
+    border-radius:7px;
+}
+#div20{
+    margin:30px 0px 0px 20px;
+}
+#div20 h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-large;
+    text-indent:20px;
+}
+#div20 p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+    color: gray;
+    margin-top:-15px;
+    text-indent:20px;
+}
+#div20 table{
+    text-indent:20px;
+}
+#div20 table td img{
+    border-radius:7px;
+}
+#div21{
+    margin:30px 0px 0px 20px;
+    overflow: auto;
+}
+#div21::-webkit-scrollbar{
+    width:0%;
+}
+#div21 h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-large;
+    text-indent:20px;
+    margin-bottom:10px;
+}
+#div21 table{
+    text-indent:20px;
+}
+#div21 table td img{
+    border-radius:7px;
+}
+#div22{
+    margin:30px 0px 0px 20px;
+}
+#div22 h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-large;
+    text-indent:20px;
+}
+#div22 p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+    color: gray;
+    margin-top:-15px;
+    text-indent:20px;
+}
+#div22 table{
+    text-indent:20px;
+}
+#div22 table td img{
+    border-radius:7px;
+}
+#div22 fieldset{
+    border-color: gray;
+    border-width: thin;
+}
+.t9{
+    font-size: x-large;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.t10{
+    font-size: large;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#div23{
+    margin:30px 0px 0px 20px;
+}
+#div23 table{
+    text-indent: 20px;
+}
+#img2{
+    margin:30px 0px 0px 40px;
+}
+#fs{
+    background-color:rgba(128, 128, 128, 0.082);
+    border-width: 0px;
+    margin:30px 0px 0px 0px;
+    padding:10px 0px 30px 0px;
+}
+#div24{
+    margin:0px 0px 0px 0px;
+
+}
+#div24 fieldset{
+    background-color: rgb(58, 64, 71);
+    color:white;
+    border-color:rgb(58, 64, 71);
+}
+#div24 table{
+    list-style-type: none;
+    font-size: large;
+    font-family: Arial, Helvetica, sans-serif;
+    text-indent: 130px;
+    margin-bottom:30px;
+}
+#div24 table td input{
+    background-color:rgb(58, 64, 71);
+    border-color:rgb(58, 64, 71);
+    color:white;
+    margin-top:20px;
+    margin-right:0px;
+    font-size: large;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.img3{
+    margin-right:20px;
+    margin-bottom:-5px;
+}
+#div25{
+    margin:0px 0px 0px 0px;
+
+}
+#div25 fieldset{
+    background-color:rgb(140, 141, 148);
+    color:white;
+    border-color:rgb(140, 141, 148);
+}
+#div25 table{
+    list-style-type: none;
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+    text-indent: 110px;
+    margin-bottom:30px;
+    margin-top:20px ;
+}
+#t3{
+    font-size: large;
+    color: white;
+    font-weight: bold;
+}
+#div26{
+    margin:100px 20px 100px 60px;
+}
+#div27{
+    background-color: rgba(128, 128, 128, 0.144);
+    margin:0px 0px 0px 0px;
+}
+#p3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+    padding-left:30px;
+    color: gray;
+    padding-top: 30px;
+}
+#p4{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    padding-left:30px;
+    color:gray;
+    text-align:left;
+    padding-bottom: 30px;
+}
